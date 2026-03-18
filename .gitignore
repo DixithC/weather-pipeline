@@ -3,3 +3,16 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
+lambda_fn/bin/
+lambda_fn/certifi-2026.2.25.dist-info/
+lambda_fn/charset_normalizer-3.4.6.dist-info/
+lambda_fn/idna-3.11.dist-info/
+lambda_fn/requests/
+lambda_fn/requests-2.32.5.dist-info/
+lambda_fn/urllib3-2.6.3.dist-info/
+lambda_fn/charset_normalizer/
+lambda_fn/81d243bd2c585b0f4821__mypyc.cp313-win_amd64.pyd
+lambda_fn/urllib3/
+lambda_fn/certifi/
+lambda_fn/idna/
+lambda_fn/*.zip
