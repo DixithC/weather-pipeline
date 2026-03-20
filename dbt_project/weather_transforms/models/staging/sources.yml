@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: weather_db
+    catalog: AwsDataCatalog
+    schema: weather_db
+    tables:
+      - name: weather
+        description: "Raw hourly weather data from OpenWeatherMap API"

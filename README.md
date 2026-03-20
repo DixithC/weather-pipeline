@@ -21,5 +21,5 @@ OpenWeatherMap API → AWS Lambda (hourly) → S3 Data Lake → Glue Catalog →
 - [x] Phase 3 — OpenWeather API + Python ingestion script
 - [x] Phase 4 — Lambda + hourly schedule
 - [x] Phase 5 — Glue Crawler + Athena SQL
-- [ ] Phase 6 — dbt transformations
+- [x] Phase 6 — dbt transformations
 - [ ] Phase 7 — Airflow orchestration
