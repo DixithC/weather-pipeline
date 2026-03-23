@@ -1,0 +1,28 @@
+[2026-03-23T12:59:29.974+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_pipeline.run_dbt_staging scheduled__2026-03-23T08:00:00+00:00 [queued]>
+[2026-03-23T12:59:30.046+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_pipeline.run_dbt_staging scheduled__2026-03-23T08:00:00+00:00 [queued]>
+[2026-03-23T12:59:30.052+0000] {taskinstance.py:2170} INFO - Starting attempt 3 of 3
+[2026-03-23T12:59:30.208+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): run_dbt_staging> on 2026-03-23 08:00:00+00:00
+[2026-03-23T12:59:30.302+0000] {standard_task_runner.py:60} INFO - Started process 7991 to run task
+[2026-03-23T12:59:30.369+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'weather_pipeline', 'run_dbt_staging', 'scheduled__2026-03-23T08:00:00+00:00', '--job-id', '82', '--raw', '--subdir', 'DAGS_FOLDER/weather_pipeline_dag.py', '--cfg-path', '/tmp/tmpvhc_vq6k']
+[2026-03-23T12:59:30.386+0000] {standard_task_runner.py:88} INFO - Job 82: Subtask run_dbt_staging
+[2026-03-23T12:59:30.905+0000] {task_command.py:423} INFO - Running <TaskInstance: weather_pipeline.run_dbt_staging scheduled__2026-03-23T08:00:00+00:00 [running]> on host 8331dd72294e
+[2026-03-23T12:59:31.597+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='you' AIRFLOW_CTX_DAG_ID='weather_pipeline' AIRFLOW_CTX_TASK_ID='run_dbt_staging' AIRFLOW_CTX_EXECUTION_DATE='2026-03-23T08:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-23T08:00:00+00:00'
+[2026-03-23T12:59:31.625+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-23T12:59:31.633+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/dbt_project && dbt run --select stg_weather --project-dir /opt/***/dbt_project --profiles-dir /opt/***/dbt_project']
+[2026-03-23T12:59:31.731+0000] {subprocess.py:86} INFO - Output:
+[2026-03-23T12:59:49.403+0000] {subprocess.py:93} INFO - [0m12:59:49  Running with dbt=1.8.7
+[2026-03-23T12:59:49.493+0000] {subprocess.py:93} INFO - [0m12:59:49  Encountered an error:
+[2026-03-23T12:59:49.495+0000] {subprocess.py:93} INFO - Runtime Error
+[2026-03-23T12:59:49.496+0000] {subprocess.py:93} INFO -   Could not find profile named 'weather_transforms'
+[2026-03-23T12:59:53.043+0000] {subprocess.py:97} INFO - Command exited with return code 2
+[2026-03-23T12:59:53.126+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/bash.py", line 212, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-03-23T12:59:53.144+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=weather_pipeline, task_id=run_dbt_staging, execution_date=20260323T080000, start_date=20260323T125929, end_date=20260323T125953
+[2026-03-23T12:59:53.207+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 82 for task run_dbt_staging (Bash command failed. The command returned a non-zero exit code 2.; 7991)
+[2026-03-23T12:59:53.320+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-03-23T12:59:53.624+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

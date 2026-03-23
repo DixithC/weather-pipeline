@@ -1,0 +1,105 @@
+[2026-03-23T15:00:21.521+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_pipeline.run_dbt_staging scheduled__2026-03-23T14:00:00+00:00 [queued]>
+[2026-03-23T15:00:21.543+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_pipeline.run_dbt_staging scheduled__2026-03-23T14:00:00+00:00 [queued]>
+[2026-03-23T15:00:21.544+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 3
+[2026-03-23T15:00:21.587+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): run_dbt_staging> on 2026-03-23 14:00:00+00:00
+[2026-03-23T15:00:21.607+0000] {standard_task_runner.py:60} INFO - Started process 34711 to run task
+[2026-03-23T15:00:21.616+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'weather_pipeline', 'run_dbt_staging', 'scheduled__2026-03-23T14:00:00+00:00', '--job-id', '108', '--raw', '--subdir', 'DAGS_FOLDER/weather_pipeline_dag.py', '--cfg-path', '/tmp/tmpme75mwx3']
+[2026-03-23T15:00:21.633+0000] {standard_task_runner.py:88} INFO - Job 108: Subtask run_dbt_staging
+[2026-03-23T15:00:22.032+0000] {task_command.py:423} INFO - Running <TaskInstance: weather_pipeline.run_dbt_staging scheduled__2026-03-23T14:00:00+00:00 [running]> on host 3fda66aeb31d
+[2026-03-23T15:00:22.721+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='you' AIRFLOW_CTX_DAG_ID='weather_pipeline' AIRFLOW_CTX_TASK_ID='run_dbt_staging' AIRFLOW_CTX_EXECUTION_DATE='2026-03-23T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-23T14:00:00+00:00'
+[2026-03-23T15:00:22.736+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-23T15:00:22.742+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/dbt_project && dbt run --select stg_weather --project-dir /opt/***/dbt_project ']
+[2026-03-23T15:00:22.801+0000] {subprocess.py:86} INFO - Output:
+[2026-03-23T15:00:34.073+0000] {subprocess.py:93} INFO - [0m15:00:34  Running with dbt=1.8.7
+[2026-03-23T15:00:36.677+0000] {subprocess.py:93} INFO - [0m15:00:36  Registered adapter: athena=1.8.4
+[2026-03-23T15:00:39.567+0000] {subprocess.py:93} INFO - [0m15:00:39  Found 2 models, 1 source, 450 macros
+[2026-03-23T15:00:39.580+0000] {subprocess.py:93} INFO - [0m15:00:39
+[2026-03-23T15:00:39.655+0000] {subprocess.py:93} INFO - [0m15:00:39  dbt.adapters.athena.constants adapter: Got an error when attempting to open a Athena connection due to The config profile (default) could not be found
+[2026-03-23T15:00:39.674+0000] {subprocess.py:93} INFO - [0m15:00:39
+[2026-03-23T15:00:39.677+0000] {subprocess.py:93} INFO - [0m15:00:39  Finished running  in 0 hours 0 minutes and 0.09 seconds (0.09s).
+[2026-03-23T15:00:39.704+0000] {subprocess.py:93} INFO - [0m15:00:39  Encountered an error:
+[2026-03-23T15:00:39.721+0000] {subprocess.py:93} INFO - The config profile (default) could not be found
+[2026-03-23T15:00:39.726+0000] {subprocess.py:93} INFO - [0m15:00:39  Traceback (most recent call last):
+[2026-03-23T15:00:39.732+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/adapters/athena/connections.py", line 268, in open
+[2026-03-23T15:00:39.734+0000] {subprocess.py:93} INFO -     session=get_boto3_session(connection),
+[2026-03-23T15:00:39.735+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/adapters/athena/session.py", line 28, in get_boto3_session
+[2026-03-23T15:00:39.737+0000] {subprocess.py:93} INFO -     return boto3.session.Session(
+[2026-03-23T15:00:39.741+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/boto3/session.py", line 90, in __init__
+[2026-03-23T15:00:39.745+0000] {subprocess.py:93} INFO -     self._setup_loader()
+[2026-03-23T15:00:39.752+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/boto3/session.py", line 131, in _setup_loader
+[2026-03-23T15:00:39.753+0000] {subprocess.py:93} INFO -     self._loader = self._session.get_component('data_loader')
+[2026-03-23T15:00:39.763+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/session.py", line 802, in get_component
+[2026-03-23T15:00:39.764+0000] {subprocess.py:93} INFO -     return self._components.get_component(name)
+[2026-03-23T15:00:39.766+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/session.py", line 1140, in get_component
+[2026-03-23T15:00:39.767+0000] {subprocess.py:93} INFO -     self._components[name] = factory()
+[2026-03-23T15:00:39.768+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/session.py", line 199, in <lambda>
+[2026-03-23T15:00:39.772+0000] {subprocess.py:93} INFO -     lambda: create_loader(self.get_config_variable('data_path')),
+[2026-03-23T15:00:39.778+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/session.py", line 323, in get_config_variable
+[2026-03-23T15:00:39.779+0000] {subprocess.py:93} INFO -     return self.get_component('config_store').get_config_variable(
+[2026-03-23T15:00:39.781+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/configprovider.py", line 465, in get_config_variable
+[2026-03-23T15:00:39.782+0000] {subprocess.py:93} INFO -     return provider.provide()
+[2026-03-23T15:00:39.788+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/configprovider.py", line 671, in provide
+[2026-03-23T15:00:39.791+0000] {subprocess.py:93} INFO -     value = provider.provide()
+[2026-03-23T15:00:39.792+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/configprovider.py", line 761, in provide
+[2026-03-23T15:00:39.796+0000] {subprocess.py:93} INFO -     scoped_config = self._session.get_scoped_config()
+[2026-03-23T15:00:39.801+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/botocore/session.py", line 422, in get_scoped_config
+[2026-03-23T15:00:39.808+0000] {subprocess.py:93} INFO -     raise ProfileNotFound(profile=profile_name)
+[2026-03-23T15:00:39.818+0000] {subprocess.py:93} INFO - botocore.exceptions.ProfileNotFound: The config profile (default) could not be found
+[2026-03-23T15:00:39.819+0000] {subprocess.py:93} INFO - 
+[2026-03-23T15:00:39.826+0000] {subprocess.py:93} INFO - During handling of the above exception, another exception occurred:
+[2026-03-23T15:00:39.828+0000] {subprocess.py:93} INFO - 
+[2026-03-23T15:00:39.833+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-23T15:00:39.837+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/requires.py", line 138, in wrapper
+[2026-03-23T15:00:39.838+0000] {subprocess.py:93} INFO -     result, success = func(*args, **kwargs)
+[2026-03-23T15:00:39.842+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/requires.py", line 101, in wrapper
+[2026-03-23T15:00:39.843+0000] {subprocess.py:93} INFO -     return func(*args, **kwargs)
+[2026-03-23T15:00:39.844+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/requires.py", line 218, in wrapper
+[2026-03-23T15:00:39.848+0000] {subprocess.py:93} INFO -     return func(*args, **kwargs)
+[2026-03-23T15:00:39.851+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/requires.py", line 247, in wrapper
+[2026-03-23T15:00:39.852+0000] {subprocess.py:93} INFO -     return func(*args, **kwargs)
+[2026-03-23T15:00:39.853+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/requires.py", line 294, in wrapper
+[2026-03-23T15:00:39.855+0000] {subprocess.py:93} INFO -     return func(*args, **kwargs)
+[2026-03-23T15:00:39.858+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/requires.py", line 332, in wrapper
+[2026-03-23T15:00:39.861+0000] {subprocess.py:93} INFO -     return func(*args, **kwargs)
+[2026-03-23T15:00:39.863+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/cli/main.py", line 569, in run
+[2026-03-23T15:00:39.865+0000] {subprocess.py:93} INFO -     results = task.run()
+[2026-03-23T15:00:39.866+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/task/runnable.py", line 526, in run
+[2026-03-23T15:00:39.869+0000] {subprocess.py:93} INFO -     result = self.execute_with_hooks(selected_uids)
+[2026-03-23T15:00:39.871+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/task/runnable.py", line 486, in execute_with_hooks
+[2026-03-23T15:00:39.872+0000] {subprocess.py:93} INFO -     self.before_run(adapter, selected_uids)
+[2026-03-23T15:00:39.875+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/task/run.py", line 459, in before_run
+[2026-03-23T15:00:39.885+0000] {subprocess.py:93} INFO -     self.create_schemas(adapter, required_schemas)
+[2026-03-23T15:00:39.886+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/task/runnable.py", line 627, in create_schemas
+[2026-03-23T15:00:39.888+0000] {subprocess.py:93} INFO -     existing_schemas_lowered.update(ls_future.result())
+[2026-03-23T15:00:39.900+0000] {subprocess.py:93} INFO -   File "/usr/local/lib/python3.8/concurrent/futures/_base.py", line 437, in result
+[2026-03-23T15:00:39.920+0000] {subprocess.py:93} INFO -     return self.__get_result()
+[2026-03-23T15:00:39.926+0000] {subprocess.py:93} INFO -   File "/usr/local/lib/python3.8/concurrent/futures/_base.py", line 389, in __get_result
+[2026-03-23T15:00:39.928+0000] {subprocess.py:93} INFO -     raise self._exception
+[2026-03-23T15:00:39.936+0000] {subprocess.py:93} INFO -   File "/usr/local/lib/python3.8/concurrent/futures/thread.py", line 57, in run
+[2026-03-23T15:00:39.938+0000] {subprocess.py:93} INFO -     result = self.fn(*self.args, **self.kwargs)
+[2026-03-23T15:00:39.940+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt_common/utils/executor.py", line 16, in connected
+[2026-03-23T15:00:39.942+0000] {subprocess.py:93} INFO -     return func(*args, **kwargs)
+[2026-03-23T15:00:39.943+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/task/runnable.py", line 602, in list_schemas
+[2026-03-23T15:00:39.955+0000] {subprocess.py:93} INFO -     for s in adapter.list_schemas(database_quoted)
+[2026-03-23T15:00:39.956+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/adapters/athena/impl.py", line 1079, in list_schemas
+[2026-03-23T15:00:39.958+0000] {subprocess.py:93} INFO -     client = conn.handle
+[2026-03-23T15:00:39.960+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/adapters/contracts/connection.py", line 95, in handle
+[2026-03-23T15:00:39.961+0000] {subprocess.py:93} INFO -     self._handle.resolve(self)
+[2026-03-23T15:00:39.966+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/adapters/contracts/connection.py", line 119, in resolve
+[2026-03-23T15:00:39.973+0000] {subprocess.py:93} INFO -     return self.opener(connection)
+[2026-03-23T15:00:39.975+0000] {subprocess.py:93} INFO -   File "/home/***/.local/lib/python3.8/site-packages/dbt/adapters/athena/connections.py", line 283, in open
+[2026-03-23T15:00:39.976+0000] {subprocess.py:93} INFO -     raise ConnectionError(str(exc))
+[2026-03-23T15:00:39.977+0000] {subprocess.py:93} INFO - dbt_common.exceptions.connection.ConnectionError: The config profile (default) could not be found
+[2026-03-23T15:00:39.979+0000] {subprocess.py:93} INFO - 
+[2026-03-23T15:00:42.464+0000] {subprocess.py:97} INFO - Command exited with return code 2
+[2026-03-23T15:00:42.535+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/bash.py", line 212, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-03-23T15:00:42.548+0000] {taskinstance.py:1138} INFO - Marking task as UP_FOR_RETRY. dag_id=weather_pipeline, task_id=run_dbt_staging, execution_date=20260323T140000, start_date=20260323T150021, end_date=20260323T150042
+[2026-03-23T15:00:42.605+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 108 for task run_dbt_staging (Bash command failed. The command returned a non-zero exit code 2.; 34711)
+[2026-03-23T15:00:42.666+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-03-23T15:00:42.750+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
