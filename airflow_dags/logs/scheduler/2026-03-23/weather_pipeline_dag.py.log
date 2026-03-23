@@ -3225,3 +3225,143 @@
 [2026-03-23T15:57:34.621+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:57:34.620+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-03-23T15:57:34.663+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:57:34.663+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 15:00:00+00:00, run_after=2026-03-23 16:00:00+00:00
 [2026-03-23T15:57:34.705+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.169 seconds
+[2026-03-23T15:58:05.393+0000] {processor.py:161} INFO - Started process (PID=62204) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:58:05.408+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T15:58:05.411+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:58:05.410+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:58:05.591+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:58:05.711+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:58:05.710+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T15:58:05.839+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:58:05.838+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 15:00:00+00:00, run_after=2026-03-23 16:00:00+00:00
+[2026-03-23T15:58:05.938+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.566 seconds
+[2026-03-23T15:58:36.237+0000] {processor.py:161} INFO - Started process (PID=62455) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:58:36.242+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T15:58:36.246+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:58:36.245+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:58:36.297+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:58:36.342+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:58:36.341+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T15:58:36.420+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:58:36.419+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 15:00:00+00:00, run_after=2026-03-23 16:00:00+00:00
+[2026-03-23T15:58:36.511+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.291 seconds
+[2026-03-23T15:59:06.745+0000] {processor.py:161} INFO - Started process (PID=62704) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:59:06.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T15:59:06.750+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:59:06.749+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:59:06.796+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:59:06.847+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:59:06.847+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T15:59:06.903+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:59:06.903+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 15:00:00+00:00, run_after=2026-03-23 16:00:00+00:00
+[2026-03-23T15:59:06.952+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.218 seconds
+[2026-03-23T15:59:37.631+0000] {processor.py:161} INFO - Started process (PID=62956) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:59:37.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T15:59:37.646+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:59:37.645+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:59:37.758+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T15:59:37.821+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:59:37.820+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T15:59:37.875+0000] {logging_mixin.py:188} INFO - [2026-03-23T15:59:37.875+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 15:00:00+00:00, run_after=2026-03-23 16:00:00+00:00
+[2026-03-23T15:59:37.925+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.315 seconds
+[2026-03-23T16:00:08.402+0000] {processor.py:161} INFO - Started process (PID=63211) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:00:08.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:00:08.409+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:00:08.408+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:00:08.496+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:00:08.550+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:00:08.549+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:00:08.601+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:00:08.600+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:00:08.658+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.264 seconds
+[2026-03-23T16:00:39.085+0000] {processor.py:161} INFO - Started process (PID=63477) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:00:39.088+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:00:39.092+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:00:39.091+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:00:39.146+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:00:39.205+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:00:39.204+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:00:39.314+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:00:39.307+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:00:39.388+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.311 seconds
+[2026-03-23T16:01:09.767+0000] {processor.py:161} INFO - Started process (PID=63736) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:01:09.781+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:01:09.785+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:01:09.784+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:01:09.846+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:01:09.923+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:01:09.922+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:01:10.010+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:01:10.010+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:01:10.086+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.344 seconds
+[2026-03-23T16:01:40.226+0000] {processor.py:161} INFO - Started process (PID=63992) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:01:40.230+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:01:40.233+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:01:40.232+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:01:40.316+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:01:40.452+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:01:40.452+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:01:40.535+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:01:40.535+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:01:40.600+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.383 seconds
+[2026-03-23T16:02:10.824+0000] {processor.py:161} INFO - Started process (PID=64244) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:02:10.826+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:02:10.828+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:02:10.827+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:02:10.858+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:02:10.907+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:02:10.906+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:02:10.990+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:02:10.990+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:02:11.027+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.210 seconds
+[2026-03-23T16:02:41.184+0000] {processor.py:161} INFO - Started process (PID=64496) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:02:41.186+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:02:41.189+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:02:41.188+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:02:41.241+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:02:41.297+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:02:41.296+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:02:41.363+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:02:41.362+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:02:41.409+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.235 seconds
+[2026-03-23T16:03:12.021+0000] {processor.py:161} INFO - Started process (PID=64748) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:03:12.023+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:03:12.025+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:03:12.024+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:03:12.057+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:03:12.101+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:03:12.101+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:03:12.145+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:03:12.145+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:03:12.206+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.192 seconds
+[2026-03-23T16:03:42.436+0000] {processor.py:161} INFO - Started process (PID=65000) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:03:42.438+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:03:42.440+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:03:42.440+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:03:42.474+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:03:42.515+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:03:42.515+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:03:42.565+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:03:42.565+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:03:42.606+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.177 seconds
+[2026-03-23T16:04:13.446+0000] {processor.py:161} INFO - Started process (PID=65251) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:04:13.448+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:04:13.450+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:04:13.449+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:04:13.483+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:04:13.530+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:04:13.530+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:04:13.587+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:04:13.586+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:04:13.631+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.192 seconds
+[2026-03-23T16:04:44.158+0000] {processor.py:161} INFO - Started process (PID=65503) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:04:44.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:04:44.162+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:04:44.161+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:04:44.200+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:04:44.238+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:04:44.238+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:04:44.284+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:04:44.284+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:04:44.326+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.174 seconds
+[2026-03-23T16:05:14.559+0000] {processor.py:161} INFO - Started process (PID=65756) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:05:14.561+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:05:14.564+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:05:14.563+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:05:14.602+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:05:14.643+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:05:14.642+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:05:14.686+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:05:14.685+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:05:14.727+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.175 seconds
+[2026-03-23T16:05:44.852+0000] {processor.py:161} INFO - Started process (PID=66009) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:05:44.853+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:05:44.856+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:05:44.855+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:05:44.909+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:05:44.978+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:05:44.978+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:05:45.026+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:05:45.026+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:05:45.063+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.217 seconds
+[2026-03-23T16:06:15.493+0000] {processor.py:161} INFO - Started process (PID=66262) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:06:15.495+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:06:15.500+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:06:15.499+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:06:15.541+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:06:15.594+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:06:15.594+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:06:15.649+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:06:15.649+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:06:15.693+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.208 seconds
+[2026-03-23T16:06:46.192+0000] {processor.py:161} INFO - Started process (PID=66514) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:06:46.194+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:06:46.196+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:06:46.196+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:06:46.230+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:06:46.272+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:06:46.271+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:06:46.320+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:06:46.319+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:06:46.363+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.182 seconds
+[2026-03-23T16:07:17.007+0000] {processor.py:161} INFO - Started process (PID=66767) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:07:17.010+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:07:17.013+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:07:17.012+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:07:17.052+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:07:17.092+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:07:17.091+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:07:17.138+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:07:17.138+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:07:17.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.195 seconds
+[2026-03-23T16:07:47.675+0000] {processor.py:161} INFO - Started process (PID=67019) to work on /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:07:47.677+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/weather_pipeline_dag.py for tasks to queue
+[2026-03-23T16:07:47.679+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:07:47.678+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:07:47.713+0000] {processor.py:840} INFO - DAG(s) 'weather_pipeline' retrieved from /opt/airflow/dags/weather_pipeline_dag.py
+[2026-03-23T16:07:47.751+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:07:47.750+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-23T16:07:47.797+0000] {logging_mixin.py:188} INFO - [2026-03-23T16:07:47.796+0000] {dag.py:3823} INFO - Setting next_dagrun for weather_pipeline to 2026-03-23 16:00:00+00:00, run_after=2026-03-23 17:00:00+00:00
+[2026-03-23T16:07:47.837+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/weather_pipeline_dag.py took 0.171 seconds
